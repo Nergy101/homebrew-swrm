@@ -13,10 +13,9 @@ class Swrm < Formula
 
   desc "CLI-first kanban board for agent swarms"
   homepage "https://github.com/Nergy101/swarmboard"
-  url "https://files.pythonhosted.org/packages/2b/c4/ed6fa595d5a226214f4a9f3fd519e08ac9fe5cd4ab6bd2d2f9a2f8c3df65/swarmboard-0.1.0.tar.gz"
-  sha256 "c81dda10306421d41a36745bde1b72d5884fab46484e52bc498d77364cbc1414"
-  # TODO: pick an actual license for the repo and mirror it here.
-  license :unknown
+  url "https://files.pythonhosted.org/packages/f4/54/93a34e14101d47d25042a4bad2c0530768799e5e72193c4f65d4d0b51e4d/swarmboard-0.2.0.tar.gz"
+  sha256 "4a69a0f6aad1e8ad43348a6225525f24a4b26718233bbced20fa293d929ec3a5"
+  license "MIT"
 
   depends_on "python@3.12"
 
