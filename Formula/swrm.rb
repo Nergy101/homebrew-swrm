@@ -4,16 +4,15 @@
 #   brew tap Nergy101/swrm https://github.com/Nergy101/homebrew-swrm
 #   brew install swrm
 #
-# NOTE (release discipline): for every release, update `version` and `sha256`
-# with the checksum of the swarmboard sdist on the PyPI release page
-# (https://pypi.org/project/swarmboard/#files). The placeholder below fails
-# `brew install` on purpose until it is replaced, so a release can never ship
+# NOTE (release discipline): for every release, update `version`, `url` and
+# `sha256` with the sdist link + checksum from the PyPI release page
+# (https://pypi.org/project/swarmboard/#files), so a release can never ship
 # silently unverified.
 class Swrm < Formula
   desc "CLI-first kanban board for agent swarms"
   homepage "https://github.com/Nergy101/swarmboard"
-  url "https://files.pythonhosted.org/packages/source/s/swarmboard/swarmboard-0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  url "https://files.pythonhosted.org/packages/2b/c4/ed6fa595d5a226214f4a9f3fd519e08ac9fe5cd4ab6bd2d2f9a2f8c3df65/swarmboard-0.1.0.tar.gz"
+  sha256 "c81dda10306421d41a36745bde1b72d5884fab46484e52bc498d77364cbc1414"
   # TODO: pick an actual license for the repo and mirror it here.
   license :unknown
 
