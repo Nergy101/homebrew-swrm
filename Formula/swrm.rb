@@ -9,6 +9,8 @@
 # (https://pypi.org/project/swarmboard/#files), so a release can never ship
 # silently unverified.
 class Swrm < Formula
+  include Language::Python::Virtualenv
+
   desc "CLI-first kanban board for agent swarms"
   homepage "https://github.com/Nergy101/swarmboard"
   url "https://files.pythonhosted.org/packages/2b/c4/ed6fa595d5a226214f4a9f3fd519e08ac9fe5cd4ab6bd2d2f9a2f8c3df65/swarmboard-0.1.0.tar.gz"
